@@ -1,0 +1,16 @@
+{
+    "configurations": [
+        {
+            "name": "kyber-768-kma",
+            "includePath": [
+                "${workspaceFolder}/include",
+                "/usr/lib/gcc/x86_64-linux-gnu/13/include",
+                "/usr/local/include",
+                "/usr/include/x86_64-linux-gnu",
+                "/usr/include"
+            ],
+            "compilerPath": "/usr/bin/gcc"
+        }
+    ],
+    "version": 4
+}
